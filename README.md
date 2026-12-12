@@ -11,7 +11,7 @@ Celui-ci est particulièrement conçu pour décharger via une interface SPI ou I
 * [Liste et description des instructions](Documentations/uM-FPU-V3_1-Instruction-Set.pdf) de l'uM-FPU V3.1
 * [Liste et description des instructions](Documentations/uM-FPU64-Instruction-Set.pdf) de l'uM-FPU64
 
-À noter que les instructions de l'uM-FPU64 sont un sur-ensemble de celles de l'uM-FPU V3.1 avec des instructions orientées 64 bits en calcul entier et flottant
+À noter que les instructions de l'uM-FPU64 sont un sur-ensemble de celles de l'uM-FPU V3.1 avec des instructions supplémentaires orientées 64 bits en calcul entier et flottant
 
 ## 🎒 De quels µC sont-ils à l'origine ?
 * Les µC uM-FPU V1 et V2 (8 broches) sont basés sur un microcontrôleur 8 bits Microchip PIC12F (tel que le [PIC12F683](https://ww1.microchip.com/downloads/en/devicedoc/41211d_.pdf))
